@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Production builds
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment configurations
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Database local persistent store (mock data created at runtime)
+backend/db.json
+
+# System / IDE files
+.DS_Store
+.vscode/
+.idea/
+*.log
