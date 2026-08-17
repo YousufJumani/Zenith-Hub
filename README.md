@@ -1,6 +1,9 @@
 # Zenith Hub - Responsive Full-Stack Dashboard
 
 Zenith Hub is a responsive, modern full-stack web application incorporating a gorgeous user interface, a live public data feed, task management (CRUD) workspaces, and user authentication (Signup/Login/Logout) backed by JWT security.
+<img width="1194" height="649" alt="home" src="https://github.com/user-attachments/assets/9a4f4af3-daf9-4dcc-867a-febaec817b5b" />
+<img width="1212" height="844" alt="public api" src="https://github.com/user-attachments/assets/1658a75a-edd1-436d-9ed6-37fb02536e3d" />
+<img width="1177" height="659" alt="login" src="https://github.com/user-attachments/assets/c223b3c7-a009-4b03-b453-321e890001da" />
 
 ---
 
